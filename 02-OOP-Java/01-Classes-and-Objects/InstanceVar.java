@@ -19,7 +19,7 @@ class InstanceVar
         StaticVar s2 = new StaticVar(); // 2nd student
         s2.name = "Krishna";
 
-        s1.show(); //Sarthak studies at PREC loni
-        s2.show(); // Priya studies at PREC loni
+        s1.show(); // Sarthak studies at PREC loni
+        s2.show(); // Krishna studies at PREC loni
     }
 }
